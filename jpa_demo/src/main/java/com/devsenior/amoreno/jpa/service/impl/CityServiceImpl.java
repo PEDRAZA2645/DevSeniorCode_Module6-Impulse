@@ -1,4 +1,4 @@
-package com.devsenior.amoreno.jpa.service;
+package com.devsenior.amoreno.jpa.service.impl;
 
 import java.util.List;
 
@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 import com.devsenior.amoreno.jpa.model.dto.CityUpdateRequest;
 import com.devsenior.amoreno.jpa.model.entity.City;
 import com.devsenior.amoreno.jpa.repository.CityRepository;
+import com.devsenior.amoreno.jpa.service.CityService;
 
 import lombok.RequiredArgsConstructor;
 

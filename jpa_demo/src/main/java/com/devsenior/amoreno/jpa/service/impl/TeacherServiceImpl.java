@@ -1,4 +1,4 @@
-package com.devsenior.amoreno.jpa.service;
+package com.devsenior.amoreno.jpa.service.impl;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -13,6 +13,7 @@ import com.devsenior.amoreno.jpa.model.entity.Teacher;
 import com.devsenior.amoreno.jpa.repository.CityRepository;
 import com.devsenior.amoreno.jpa.repository.CustomRepository;
 import com.devsenior.amoreno.jpa.repository.TeacherRepository;
+import com.devsenior.amoreno.jpa.service.TeacherService;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.criteria.Predicate;
